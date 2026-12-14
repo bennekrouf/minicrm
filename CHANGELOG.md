@@ -1,5 +1,14 @@
 # Changelog
 
+## [Unreleased]
+
+### Changed
+
+- The MCP window now adds MiniCRM to Cursor and Hermes too, beside ChatGPT
+  (through Codex), Claude and Claude Code, and says why Grok Bot can't reach
+  it: Grok Bot runs on a computer of its own in the cloud. VS Code is no
+  longer listed.
+
 ## [0.1.12] - 2026-11-27
 
 ### Added
